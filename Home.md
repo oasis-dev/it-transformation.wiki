@@ -1,3 +1,5 @@
+## TEST PAGE TO BE REMOVED 
+
 ## Mandatory OASIS header, do not move or remove:
 ||NOTE: This wiki is provided by the [[http://www.oasis-open.org/|OASIS]] standards consortium as a collaborative tool for members of the [[http://www.oasis-open.org/committees/dita/|OASIS DITA Technical Committee]], who are permitted to post to these pages. As this is an official workspace of the TC, the [[http://www.oasis-open.org/who/intellectualproperty.php|OASIS IPR Policy]] and [[http://www.oasis-open.org/who/policies_procedures.php|other OASIS rules]] apply to its use. To learn more about the work of the TC, send a comment, or join this effort, visit the [[http://www.oasis-open.org/committees/dita/|OASIS DITA TC]] homepage. ||Wiki pages are transient documents, so intermediate edits may not be saved. TC members should move all permanent work and stable artifacts to the TC's [[http://www.oasis-open.org/committees/documents.php?wg_abbrev=dita/|document repository]], where the archival work product of the TC also can be viewed by the public. 
 
